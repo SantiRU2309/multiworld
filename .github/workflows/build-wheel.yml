@@ -36,13 +36,13 @@ jobs:
           python -m build
 
       - name: Upload wheel artifacts
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: wheels-py${{ matrix.python-version }}
           path: multiworld-linux-v0.14/dist/*.whl
 
       - name: Upload dist folder for releases
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: dist-py${{ matrix.python-version }}
           path: multiworld-linux-v0.14/dist/
